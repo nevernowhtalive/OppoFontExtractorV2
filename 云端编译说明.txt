@@ -1,0 +1,13 @@
+OPPO 字体提取器 V2.0 - GitHub 云端编译说明
+
+1. 登录/注册 GitHub（https://github.com）。
+2. 新建一个 Repository，建议命名 OppoFontExtractorV2。
+3. 将本压缩包解压，把压缩包内 OppoFontExtractorV2 文件夹中的全部内容（包括隐藏的 .github 文件夹）上传到仓库根目录；不要再套一层文件夹。
+4. 打开仓库的 Actions 页面。
+5. 选择 “Build OPPO Font Extractor APK”，点击 Run workflow，再点击绿色的 Run workflow。
+6. 等待任务完成。成功后打开该次运行页面，在 Artifacts 区域下载 OPPO-Font-Extractor-V2-debug。
+7. 解压下载的 artifact，得到 app-debug.apk，传到手机安装。
+
+注意：该工作流由 GitHub 的云端 Ubuntu 环境编译，不是本地 ChatGPT 容器直接编译。Debug APK 仅供测试安装，不是正式签名发布版。
+
+当前项目仍需真实 OPPO Reno PCAM00 / ColorOS 11.1 真机测试。应用只能扫描系统允许访问的文件，不能保证读取主题商店私有缓存或解密专有加密资源。
